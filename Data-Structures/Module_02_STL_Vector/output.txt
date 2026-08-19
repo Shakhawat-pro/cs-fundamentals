@@ -1,16 +1,1 @@
-First vector (known size): 5
-1. Ratul Hossain
-2. Ratul Hossain
-3. Ratul Hossain
-4. Ratul Hossain
-5. Ratul Hossain
-
-
-Second vector (unknown size): 7
-1. Ratul Hossain
-2. Ratul Hossain
-3. Ratul Hossain
-4. Ratul Hossain
-5. Ratul Hossain
-6. Ratul Hossain
-7. Ratul Hossain
+3 4 1 2 
